@@ -1,0 +1,73 @@
+<!-- SMS Template Management Page -->
+<div class="admin-page bg-[#F5F7FA] min-h-screen font-sans">
+
+    <!-- Top Navigation -->
+    <header class="w-full bg-white border-b border-gray-200 p-4 flex justify-between items-center">
+        <div class="flex items-center space-x-3">
+            <img src="/assets/logo.png" class="h-8" alt="Logo">
+            <h1 class="text-xl font-semibold text-gray-800">Admin Dashboard</h1>
+        </div>
+
+        <div class="flex items-center space-x-4">
+            <span class="text-gray-600 text-sm">Admin</span>
+            <img src="/assets/admin-profile.png" class="h-8 w-8 rounded-full border" alt="Admin">
+        </div>
+    </header>
+
+    <!-- Page Layout -->
+    <div class="flex">
+
+        <!-- Sidebar -->
+        <aside class="w-64 bg-white border-r border-gray-200 min-h-screen p-4">
+            <nav class="space-y-2 text-gray-700">
+                <a href="#" class="block p-2 rounded hover:bg-gray-100">Dashboard Overview</a>
+                <a href="#" class="block p-2 rounded hover:bg-gray-100">Orders Management</a>
+                <a href="#" class="block p-2 rounded hover:bg-gray-100">Products</a>
+                <a href="#" class="block p-2 rounded hover:bg-gray-100">Customers</a>
+                <a href="#" class="block p-2 rounded hover:bg-gray-100">Messages & Reviews</a>
+                <a href="#" class="block p-2 rounded hover:bg-gray-100">Email Templates</a>
+                <a href="#" class="block p-2 rounded bg-black text-white">SMS Templates</a>
+                <a href="#" class="block p-2 rounded hover:bg-gray-100">Settings</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 p-8">
+
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                <h2 class="text-2xl font-semibold text-gray-800 mb-6">SMS Template Management</h2>
+
+                <!-- Select Template -->
+                <div class="mb-6">
+                    <label class="block font-medium mb-2 text-gray-700">Select SMS Template</label>
+                    <select class="w-full p-3 border rounded-lg bg-gray-50">
+                        <option>Order Confirmation</option>
+                        <option>Order Shipped</option>
+                        <option>Order Delivered</option>
+                        <option>Password Reset</option>
+                        <option>Account Verification</option>
+                    </select>
+                </div>
+
+                <!-- SMS Preview -->
+                <div class="mb-6">
+                    <label class="block font-medium mb-2 text-gray-700">SMS Content (plain text)</label>
+                    <textarea class="w-full p-4 border rounded-lg h-40 bg-gray-50 font-mono text-sm">
+Hi {{customer_name}}, your order #{{order_number}} has been received. 
+We will process and update you shortly. 
+Thank you for shopping with {{store_name}}.
+                    </textarea>
+                </div>
+
+                <!-- Save Button -->
+                <div class="flex justify-end">
+                    <button class="px-6 py-3 bg-black text-white rounded-lg font-medium hover:bg-gray-800">
+                        Save Template
+                    </button>
+                </div>
+
+            </div>
+
+        </main>
+    </div>
+</div>
